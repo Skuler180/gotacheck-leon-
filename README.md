@@ -62,11 +62,11 @@ La interfaz usa azul para las acciones principales, naranja para reportar fugas 
 
 | ID | Criterio de la Actividad 3 | Situación en esta versión |
 |---|---|---|
-| RNF-01 | Adaptación a celulares y tabletas | Se usa Bootstrap y hay una captura del panel ciudadano en formato móvil. Faltan las demás vistas y tamaños. |
+| RNF-01 | Adaptación a celulares y tabletas |Se utiliza Bootstrap para adaptar las ocho vistas a diferentes tamaños de pantalla. La documentación final incluye 24 capturas en resoluciones de móvil, tablet y escritorio.|
 | RNF-02 | Almacenar contraseñas con hash | El modo local guarda las claves de práctica en el navegador como texto. Este criterio sigue pendiente. Usar únicamente credenciales ficticias. |
 | RNF-03 | Cargar las vistas principales en tres segundos o menos | Falta medir los tiempos de carga de la versión publicada. |
 | RNF-04 | Usabilidad y contraste | Se utilizan etiquetas de formulario y una paleta azul y blanca. Falta documentar la revisión de contraste y navegación con teclado. |
-| RNF-05 | Alcanzar 99 % de disponibilidad | Para evaluar este porcentaje se necesita publicar el sitio y registrar su disponibilidad durante un periodo definido. |
+| RNF-05 | Alcanzar 99 % de disponibilidad |El sitio se encuentra publicado en GitHub Pages. Falta registrar su disponibilidad durante un periodo definido para comprobar el cumplimiento del 99 %.|
 
 ## Uso de IA
 
