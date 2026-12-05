@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   GotaCheck León - Panel Administrador
+  </title>
+  <link href="BS/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="css/estilo.css" rel="stylesheet"/>
+ </head>
+ <body data-rol="admin">
+  <header>
+   <nav aria-label="Navegación principal" class="navbar navbar-expand-lg">
+    <a class="logo-container" href="index.html">
+     <img alt="GotaCheck León" class="logo-img" src="imagenes/logo-gotacheck.png"/>
+     <span class="logo-texto">
+      GotaCheck
+      <span>
+       León
+      </span>
+     </span>
+    </a>
+    <button aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" class="navbar-toggler" data-bs-target="#menu" data-bs-toggle="collapse" type="button">
+     <span class="navbar-toggler-icon">
+     </span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="menu">
+     <div class="nav-menu d-flex flex-wrap gap-2 align-items-center">
+      <a class="btn-menu btn-outline" href="index.html">
+       Inicio
+      </a>
+      <a aria-current="page" class="btn-menu btn-outline activo-nav" href="dashboard-admin.html">
+       Mi panel
+      </a>
+      <button class="btn-menu btn-primario" id="salir" type="button">
+       Cerrar sesión
+      </button>
+     </div>
+    </div>
+   </nav>
+  </header>
+  <main class="container-fluid d-none" id="privado">
+   <div aria-live="polite" class="alert d-none" id="mensaje" role="status">
+   </div>
+   <p class="modo" id="modo">
+   </p>
+   <section class="card perfil-panel">
+    <div aria-hidden="true" class="avatar-rol">
+     A
+    </div>
+    <div>
+     <h1 class="h3">
+      Administrador
+     </h1>
+     <p id="infoUsuario">
+     </p>
+    </div>
+   </section>
+   <section class="card">
+    <div class="card-header">
+     <h2>
+      Gestión General de Usuarios y Asignación de Roles
+     </h2>
+    </div>
+    <div class="form-group">
+     <label for="buscar-usuarios">
+      Buscar por nombre, correo o rol
+     </label>
+     <input class="form-control" id="buscar-usuarios" type="search"/>
+    </div>
+    <button class="btn-menu btn-outline" id="actualizar-usuarios" type="button">
+     Actualizar usuarios
+    </button>
+    <div class="table-responsive">
+     <table class="table align-middle">
+      <thead>
+       <tr>
+        <th scope="col">
+         Nombre
+        </th>
+        <th scope="col">
+         Correo
+        </th>
+        <th scope="col">
+         Rol asignado
+        </th>
+        <th scope="col">
+         Acciones
+        </th>
+       </tr>
+      </thead>
+      <tbody id="usuarios">
+      </tbody>
+     </table>
+    </div>
+   </section>
+   <section class="card">
+    <div class="card-header">
+     <h2>
+      Reportes del sistema
+     </h2>
+    </div>
+    <div class="form-group">
+     <label for="buscar">
+      Buscar por folio, colonia o calle
+     </label>
+     <input class="form-control" id="buscar" type="search"/>
+    </div>
+    <div class="form-group">
+     <label for="filtro">
+      Estado
+     </label>
+     <select class="form-select" id="filtro">
+      <option value="">
+       Todos
+      </option>
+      <option value="En revisión">
+       En revisión
+      </option>
+      <option value="Asignado">
+       Asignado
+      </option>
+      <option value="En reparación">
+       En reparación
+      </option>
+      <option value="Reparado">
+       Reparado
+      </option>
+     </select>
+    </div>
+    <button class="btn-menu btn-outline" id="actualizar" type="button">
+     Actualizar lista
+    </button>
+    <div class="table-responsive">
+     <table class="table align-middle">
+      <thead>
+       <tr>
+        <th scope="col">
+         Folio
+        </th>
+        <th scope="col">
+         Ubicación
+        </th>
+        <th scope="col">
+         Fecha
+        </th>
+        <th scope="col">
+         Estado
+        </th>
+        <th scope="col">
+         Detalle
+        </th>
+       </tr>
+      </thead>
+      <tbody id="filas">
+      </tbody>
+     </table>
+    </div>
+   </section>
+   <section class="card">
+    <div class="card-header">
+     <h2>
+      Mensajes de contacto
+     </h2>
+    </div>
+    <div id="contactos">
+    </div>
+   </section>
+  </main>
+  <div class="container py-4" id="espera" role="status">
+   Verificando sesión...
+  </div>
+  <div aria-hidden="true" aria-labelledby="titulo-detalle" class="modal fade" id="detalle" tabindex="-1">
+   <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h2 class="modal-title fs-5" id="titulo-detalle">
+       Detalle del reporte
+      </h2>
+      <button aria-label="Cerrar" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body" id="contenido-detalle">
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Cerrar
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <footer>
+   <p>
+    © 2026 GotaCheck León - Universidad Tecnológica de León (UTL)
+   </p>
+   <p>
+    Proyecto académico independiente · No es un canal oficial de SAPAL.
+   </p>
+  </footer>
+  <script src="BS/js/bootstrap.bundle.min.js">
+  </script>
+  <script src="js/config.js">
+  </script>
+  <script src="js/api.js">
+  </script>
+  <script src="js/main.js">
+  </script>
+  <script src="js/panel.js">
+  </script>
+ </body>
+</html>

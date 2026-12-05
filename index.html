@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <link href="BS/css/bootstrap.min.css" rel="stylesheet"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   GotaCheck León - Monitoreo de Tandeo y Reporte de Fugas
+  </title>
+  <link href="css/estilo.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header>
+   <nav aria-label="Navegación principal" class="navbar navbar-expand-lg">
+    <a class="logo-container" href="index.html">
+     <img alt="GotaCheck León" class="logo-img" src="imagenes/logo-gotacheck.png"/>
+    </a>
+    <button aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" class="navbar-toggler" data-bs-target="#menu" data-bs-toggle="collapse" type="button">
+     <span class="navbar-toggler-icon">
+     </span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-between" id="menu">
+     <div class="nav-links">
+      <a aria-current="page" class="active" href="index.html">
+       Inicio
+      </a>
+      <a href="#como-funciona">
+       ¿Cómo funciona?
+      </a>
+      <a href="#sobre-nosotros">
+       Sobre nosotros
+      </a>
+      <a href="#contacto">
+       Contacto
+      </a>
+     </div>
+     <div class="nav-botones" id="acceso-nav">
+      <a class="btn-menu btn-outline" href="login.html">
+       Iniciar sesión
+      </a>
+      <a class="btn-menu btn-primario" href="registro.html">
+       Registrarse
+      </a>
+     </div>
+    </div>
+   </nav>
+  </header>
+  <main>
+   <section class="hero-section">
+    <div class="hero-content">
+     <h1>
+      Consulta los días de agua en tu colonia
+     </h1>
+     <p>
+      Revisa el calendario semanal de tu colonia en León. Si encuentras una fuga en la calle, puedes registrarla aquí y consultar su avance con el folio.
+     </p>
+     <div class="d-flex gap-3 flex-wrap">
+      <a class="btn-menu btn-primario" href="login.html">
+       <span aria-hidden="true" class="material-symbols-outlined">
+        ⌕
+       </span>
+       Consultar Mi Colonia
+      </a>
+      <a class="btn-menu btn-alerta" href="nuevo-reporte.html">
+       <span aria-hidden="true" class="material-symbols-outlined">
+        ⚠
+       </span>
+       Reportar una Fuga
+      </a>
+     </div>
+    </div>
+    <div class="hero-image">
+
+     <img alt="Agua y cuidado del recurso en León Guanajuato" class="img-fluid" src="imagenes/hero-leon.jpg"/>
+    </div>
+   </section>
+   <!-- SECCIÓN 1: ¿CÓMO FUNCIONA? -->
+   <section class="card seccion-informativa" id="como-funciona">
+    <div class="card-header">
+     <h2>
+      ¿Cómo funciona GotaCheck?
+     </h2>
+    </div>
+    <p>
+     Desde tu cuenta de ciudadano puedes consultar el calendario y dar seguimiento a una fuga.
+    </p>
+    <div class="grid-3-cols">
+     <div class="info-box">
+      <span aria-hidden="true" class="material-symbols-outlined">
+       ▦
+      </span>
+      <h3>
+       1. Consulta tu Colonia
+      </h3>
+      <p>
+       Revisa los días de suministro registrados por los supervisores y planifica tus actividades.
+      </p>
+     </div>
+     <div class="info-box">
+      <span aria-hidden="true" class="material-symbols-outlined">
+       ⚠
+      </span>
+      <h3>
+       2. Reporta Fugas
+      </h3>
+      <p>
+       Si ves una fuga en la calle, levanta un reporte con la calle y la colonia desde tu celular. También puedes agregar una foto.
+      </p>
+     </div>
+     <div class="info-box">
+      <span aria-hidden="true" class="material-symbols-outlined">
+       ⚒
+      </span>
+      <h3>
+       3. Revisa tu folio
+      </h3>
+      <p>
+       Entra a tu historial de reportes y busca el folio para saber si la fuga ya fue asignada, está en reparación o quedó reparada.
+      </p>
+     </div>
+    </div>
+   </section>
+   <!-- SECCIÓN 2: SOBRE NOSOTROS -->
+   <section class="card seccion-informativa" id="sobre-nosotros">
+    <div class="card-header">
+     <h2>
+      Sobre Nosotros
+     </h2>
+    </div>
+    <p>
+     Somos estudiantes de la Universidad Tecnológica de León y creamos GotaCheck León para la materia de Aplicaciones Web.
+    </p>
+    <p>
+     Elegimos este proyecto para reunir en un mismo lugar dos consultas comunes: qué días hay suministro de agua en una colonia y qué ha pasado con una fuga después de reportarla.
+    </p>
+   </section>
+   <!-- SECCIÓN 3: CONTACTO -->
+   <section class="card seccion-informativa" id="contacto">
+    <div class="card-header">
+     <h2>
+      Contáctanos
+     </h2>
+    </div>
+    <p>
+     ¿Tienes dudas o sugerencias? Envía un mensaje al administrador de GotaCheck. Este formulario no contacta directamente a SAPAL.
+    </p>
+    <div aria-live="polite" class="alert d-none" id="mensaje" role="status">
+    </div>
+    <p class="modo" id="modo">
+    </p>
+    <form class="formulario-contacto mt-3" id="form-contacto">
+     <div class="form-group">
+      <label for="nombre-contacto">
+       Nombre Completo:
+      </label>
+      <input class="form-control" id="nombre-contacto" maxlength="150" placeholder="Ej. Ana Pérez" required="" type="text"/>
+     </div>
+     <div class="form-group">
+      <label for="email-contacto">
+       Correo Electrónico:
+      </label>
+      <input class="form-control" id="email-contacto" maxlength="150" placeholder="tu@correo.com" required="" type="email"/>
+     </div>
+     <div class="form-group">
+      <label for="mensaje-contacto">
+       Tu Mensaje:
+      </label>
+      <textarea class="form-control" id="mensaje-contacto" maxlength="1000" placeholder="Escribe tus comentarios aquí..." required="" rows="4"></textarea>
+     </div>
+
+     <button class="btn-menu btn-primario" type="submit">
+      Enviar Mensaje
+     </button>
+    </form>
+   </section>
+  </main>
+  <footer>
+   <p>
+    © 2026 GotaCheck León - Universidad Tecnológica de León (UTL)
+   </p>
+   <p>
+    Proyecto académico independiente · No es un canal oficial de SAPAL.
+   </p>
+  </footer>
+  <script src="BS/js/bootstrap.bundle.min.js">
+  </script>
+  <script src="js/config.js">
+  </script>
+  <script src="js/api.js">
+  </script>
+  <script src="js/main.js">
+  </script>
+  <script src="js/inicio.js">
+  </script>
+ </body>
+</html>

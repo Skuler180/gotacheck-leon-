@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   GotaCheck León - Registro
+  </title>
+  <link href="BS/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="css/estilo.css" rel="stylesheet"/>
+ </head>
+ <body class="body-login">
+  <main class="login-split-layout">
+   <div class="login-left">
+    <section class="login-box">
+     <a class="btn-volver" href="index.html">
+      ← Volver al inicio
+     </a>
+     <div class="login-header">
+      <a href="index.html">
+       <img alt="GotaCheck León" class="logo-img" src="imagenes/logo-gotacheck.png"/>
+      </a>
+      <h1 class="h3">
+       Registro
+      </h1>
+      <p>
+       Consulta el servicio de agua en tu colonia.
+      </p>
+     </div>
+     <div class="tabs-container">
+      <a class="tab-btn" href="login.html">
+       Iniciar sesión
+      </a>
+      <a class="tab-btn active" href="registro.html">
+       Registrarse
+      </a>
+     </div>
+     <div aria-live="polite" class="alert d-none" id="mensaje" role="status">
+     </div>
+     <p class="modo" id="modo">
+     </p>
+     <form id="form-registro">
+      <div class="form-group">
+       <label for="reg-nombre">
+        Nombre completo
+       </label>
+       <input autocomplete="name" class="form-control" id="reg-nombre" maxlength="100" minlength="3" required="" type="text"/>
+      </div>
+      <div class="form-group">
+       <label for="reg-correo">
+        Correo electrónico
+       </label>
+       <input autocomplete="email" class="form-control" id="reg-correo" maxlength="150" required="" type="email"/>
+      </div>
+      <div class="form-group">
+       <label for="reg-password">
+        Contraseña (mínimo 8 caracteres)
+       </label>
+       <input autocomplete="new-password" class="form-control" id="reg-password" maxlength="100" minlength="8" required="" type="password"/>
+      </div>
+      <div class="form-group">
+       <label for="reg-confirmar">
+        Confirmar contraseña
+       </label>
+       <input autocomplete="new-password" class="form-control" id="reg-confirmar" maxlength="100" minlength="8" required="" type="password"/>
+      </div>
+      <div class="form-group">
+       <label for="reg-colonia">
+        Colonia (opcional)
+       </label>
+       <input class="form-control" id="reg-colonia" maxlength="100" type="text"/>
+      </div>
+      <p>
+       El registro crea una cuenta de ciudadano. El administrador asigna los demás roles.
+      </p>
+      <button class="btn-menu btn-primario w-100" type="submit">
+       Registrarse
+      </button>
+     </form>
+    </section>
+   </div>
+   <div class="login-right">
+    <div class="login-banner-content">
+     <img alt="Ilustración León" class="img-fluid" src="imagenes/banner-login.png"/>
+     <h2>
+      Cada gota cuenta
+     </h2>
+     <p>
+      para un mejor León.
+     </p>
+    </div>
+   </div>
+  </main>
+  <footer>
+   <p>
+    © 2026 GotaCheck León - Universidad Tecnológica de León (UTL)
+   </p>
+   <p>
+    Proyecto académico independiente · No es un canal oficial de SAPAL.
+   </p>
+  </footer>
+  <script src="BS/js/bootstrap.bundle.min.js">
+  </script>
+  <script src="js/config.js">
+  </script>
+  <script src="js/api.js">
+  </script>
+  <script src="js/main.js">
+  </script>
+  <script src="js/login.js">
+  </script>
+ </body>
+</html>

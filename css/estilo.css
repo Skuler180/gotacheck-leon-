@@ -1,0 +1,749 @@
+/* ===================================================
+   GOTACHECK LEÓN - HOJA DE ESTILOS GENERAL COMPLETA
+   =================================================== */
+
+:root {
+    --color-primario: #0d6efd;
+    --color-primario-oscuro: #0a58ca;
+    --color-secundario: #003366;
+    --color-fondo: #f4f7f6;
+    --color-tarjeta: #ffffff;
+    --color-texto: #212529;
+    --color-texto-mutado: #6c757d;
+    --color-exito: #198754;
+    --color-alerta: #fd7e14;
+    --color-peligro: #dc3545;
+    --color-borde: #dee2e6;
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --sombra-suave: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --transicion: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ===================================================
+   ENCABEZADO Y NAVEGACIÓN (DISEÑO FIGMA)
+   =================================================== */
+header {
+    background-color: var(--color-tarjeta);
+    box-shadow: var(--sombra-suave);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    text-decoration: none;
+    color: var(--color-secundario);
+}
+
+.logo-img {
+    height: 60px;
+    width: auto;
+    max-width: 250px;
+    object-fit: contain;
+}
+
+.logo-texto {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--color-secundario);
+}
+
+.logo-texto span {
+    color: var(--color-primario);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--color-texto-mutado);
+    font-weight: 500;
+    transition: var(--transicion);
+}
+
+.nav-links a:hover {
+    color: var(--color-primario);
+}
+
+.nav-links a.active {
+    color: var(--color-primario);
+    font-weight: 600;
+}
+
+.nav-botones {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+nav.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+nav.nav-menu a {
+    text-decoration: none;
+    color: var(--color-texto);
+    font-weight: 500;
+    transition: var(--transicion);
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+}
+
+nav.nav-menu a:hover, nav.nav-menu a.active {
+    color: var(--color-primario);
+    background-color: rgba(13, 110, 253, 0.08);
+}
+
+/* ===================================================
+   BOTONES GLOBALES
+   =================================================== */
+.btn-menu {
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transicion);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primario {
+    background-color: var(--color-primario);
+    color: white !important;
+}
+
+.btn-primario:hover {
+    background-color: var(--color-primario-oscuro);
+}
+
+.btn-alerta {
+    background-color: var(--color-alerta);
+    color: white !important;
+}
+
+.btn-alerta:hover {
+    background-color: #e06b00;
+}
+
+.btn-outline {
+    border: 2px solid var(--color-primario);
+    color: var(--color-primario) !important;
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background-color: var(--color-primario);
+    color: white !important;
+}
+
+/* ===================================================
+   ESTRUCTURA PRINCIPAL Y CONTENEDORES
+   =================================================== */
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1300px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.hero-section {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    background: white;
+    padding: 2.5rem 2.5rem 0 2.5rem; 
+    border-radius: 16px;
+    box-shadow: var(--sombra-suave);
+    margin-bottom: 2rem;
+    overflow: hidden; 
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    padding-bottom: 2.5rem;
+}
+
+.hero-content h1 {
+    font-size: 2.2rem;
+    color: var(--color-secundario);
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    color: var(--color-texto-mutado);
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.hero-image {
+    width: 100%;
+    display: flex;
+    align-items: flex-end; 
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* ===================================================
+   SECCIONES INFORMATIVAS Y TARJETAS
+   =================================================== */
+.seccion-informativa {
+    scroll-margin-top: 100px; 
+}
+
+.grid-3-cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.info-box {
+    text-align: center;
+    padding: 1.8rem;
+    background-color: var(--color-fondo);
+    border-radius: 12px;
+    border: 1px solid var(--color-borde);
+    transition: var(--transicion);
+}
+
+.info-box:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-suave);
+    border-color: var(--color-primario);
+}
+
+.info-box span {
+    font-size: 3rem;
+    color: var(--color-primario);
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.info-box h3 {
+    color: var(--color-secundario);
+    margin-bottom: 0.8rem;
+    font-size: 1.2rem;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.card {
+    background-color: var(--color-tarjeta);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: var(--sombra-suave);
+    border: 1px solid var(--color-borde);
+    margin-bottom: 1.5rem;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 2px solid var(--color-fondo);
+}
+
+.card-header h2, .card-header h3 {
+    color: var(--color-secundario);
+    font-size: 1.3rem;
+}
+
+/* ===================================================
+   CALENDARIO DE TANDEO (DÍAS DE LA SEMANA)
+   =================================================== */
+.tandeo-dias {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.5rem;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.dia-box {
+    padding: 0.8rem 0.3rem;
+    border-radius: 8px;
+    background-color: #e9ecef;
+    font-weight: 600;
+}
+
+.dia-box.activo {
+    background-color: var(--color-primario);
+    color: white;
+}
+
+.dia-box .estado {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 400;
+    margin-top: 4px;
+}
+
+/* ===================================================
+   FORMULARIOS Y TABLAS
+   =================================================== */
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: var(--color-secundario);
+}
+
+.form-control, select, textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1.5px solid var(--color-borde);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: var(--transicion);
+}
+
+.form-control:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background-color: white;
+}
+
+table th, table td {
+    padding: 0.9rem;
+    text-align: left;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+table th {
+    background-color: #f8f9fa;
+    color: var(--color-secundario);
+    font-weight: 700;
+}
+
+.badge {
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge-pendiente { background-color: #fff3cd; color: #856404; }
+.badge-proceso { background-color: #cce5ff; color: #004085; }
+.badge-resuelto { background-color: #d4edda; color: #155724; }
+.badge-rol { background-color: #e2e3e5; color: #383d41; }
+
+/* ===================================================
+   DISEÑO SPLIT-SCREEN PARA PANTALLA DE LOGIN
+   =================================================== */
+.body-login {
+    margin: 0;
+    padding: 0;
+    background-color: #e3f2fd;
+    position: relative;
+}
+
+.login-split-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.login-left {
+    flex: 1;
+    background-color: #e3f2fd; 
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    padding: 3rem 2rem; 
+}
+
+.login-right {
+    flex: 1;
+    background-color: #1a73e8; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: sticky; 
+    top: 0;
+    height: 100vh; 
+    overflow: hidden; 
+}
+
+.login-banner-content {
+    text-align: center;
+}
+
+.login-banner-content h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.login-banner-content p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.login-box {
+    background: white;
+    width: 100%;
+    max-width: 540px; 
+    padding: 2.5rem 3rem; 
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.login-header h2 {
+    color: #1a202c;
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+.login-header p {
+    color: var(--color-texto-mutado);
+    font-size: 0.9rem;
+}
+
+.login-opciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    margin-top: 1rem;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--color-texto);
+}
+
+.link-olvido {
+    color: var(--color-primario);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-footer-text {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+    color: var(--color-texto-mutado);
+}
+
+.login-footer-text a {
+    color: var(--color-primario);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* BOTÓN VOLVER */
+.btn-volver {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-texto-mutado);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: var(--transicion);
+    margin-bottom: 1.5rem; 
+}
+
+.btn-volver:hover {
+    color: var(--color-primario);
+    transform: translateX(-5px);
+}
+
+/* PESTAÑAS Y SELECCIÓN DE ROLES */
+.tabs-container {
+    display: flex;
+    border-bottom: 2px solid var(--color-borde);
+    margin-bottom: 1.5rem;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 0.8rem;
+    background: none;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-texto-mutado);
+    cursor: pointer;
+    transition: var(--transicion);
+    border-bottom: 3px solid transparent;
+}
+
+.tab-btn.active {
+    color: var(--color-primario);
+    border-bottom-color: var(--color-primario);
+}
+
+.form-seccion {
+    display: none;
+}
+
+.form-seccion.active {
+    display: block;
+}
+
+.perfil-selector {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.perfil-card {
+    border: 2px solid var(--color-borde);
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    cursor: pointer;
+    transition: var(--transicion);
+    background: white;
+}
+
+.perfil-card:hover {
+    border-color: var(--color-primario);
+}
+
+.perfil-card.selected {
+    border-color: var(--color-primario);
+    background-color: rgba(13, 110, 253, 0.08);
+    box-shadow: 0 0 0 2px var(--color-primario);
+}
+
+.perfil-card span {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* ===================================================
+   FOOTER GENERAL
+   =================================================== */
+footer {
+    background-color: var(--color-secundario);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: auto;
+}
+
+footer a {
+    color: #a8dadc;
+    text-decoration: none;
+}
+
+/* ===================================================
+   MEDIA QUERIES - RESPONSIVIDAD (Móvil, Tablet, Desktop)
+   =================================================== */
+
+/* Dispositivos Móviles (< 768px) */
+@media screen and (max-width: 767px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+    
+    .nav-botones {
+        width: 100%;
+        justify-content: center;
+    }
+
+    nav.nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+    
+    .hero-content h1 {
+        font-size: 1.6rem;
+    }
+
+    .tandeo-dias {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .perfil-selector {
+        grid-template-columns: 1fr;
+    }
+
+    .login-right {
+        display: none; 
+    }
+    
+    .login-box {
+        padding: 2rem;
+    }
+}
+
+/* Tabletas (768px a 991px) */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    .hero-section {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .tandeo-dias {
+        grid-template-columns: repeat(7, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .login-right {
+        display: none; 
+    }
+    
+    .login-box {
+        padding: 2rem 2.5rem;
+    }
+}
+
+/* Equipos de escritorio (>= 992px) */
+@media only screen and (min-width: 992px) {
+    .hero-section {
+        grid-template-columns: 1.2fr 0.8fr;
+        padding: 3.5rem 3.5rem 0 3.5rem; 
+    }
+    
+    .hero-content {
+        padding-bottom: 3.5rem; 
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 2fr 1fr;
+    }
+}
+/* Ajustes de Bootstrap y de las vistas funcionales */
+.navbar { flex-direction: row; gap: 1rem; }
+.navbar-toggler { min-width: 44px; min-height: 44px; }
+.navbar-collapse { gap: 1rem; }
+.nav-links { gap: 1rem; }
+.nav-botones { flex-wrap: wrap; }
+.navbar .btn-menu, .btn, .btn-menu, .form-control, .form-select { min-height: 44px; }
+.btn-alerta { background: #b74b00; }
+.btn-alerta:hover { background: #963e00; }
+.card-header { background: transparent; padding: 0 0 .8rem; }
+.card { min-width: 0; }
+.card-header h2 { margin: 0; }
+.perfil-panel { display: flex; flex-direction: row; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+.avatar-rol { width: 70px; height: 70px; border-radius: 50%; background: var(--color-secundario); color: white; display: grid; place-items: center; font-size: 2rem; font-weight: bold; }
+.modo { color: var(--color-secundario); font-size: .9rem; }
+.reporte-main { max-width: 750px; }
+.formulario-contacto { max-width: 600px; }
+.login-split-layout { margin: 0; padding: 0; max-width: none; }
+.login-banner-content img { max-width: 80%; margin-bottom: 2rem; }
+.login-left, .login-right { min-width: 0; }
+.login-box .btn-menu { justify-content: center; }
+.tab-btn { text-decoration: none; text-align: center; flex: 1; }
+.activo-nav { background: #e3f2fd; }
+.table td { overflow-wrap: anywhere; }
+.table .btn-menu { white-space: normal; }
+.table select { min-width: 140px; }
+.foto-detalle { max-height: 320px; object-fit: contain; }
+:focus-visible { outline: 3px solid #003366; outline-offset: 3px; }
+@media (max-width: 991px) {
+ .navbar-collapse { width: 100%; }
+ .nav-links, .nav-botones { justify-content: flex-start; margin: .75rem 0; }
+ .dashboard-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 575px) {
+ main { padding: 0 .8rem; margin: 1rem auto; }
+ .card, .hero-section { padding: 1rem; }
+ .grid-3-cols { grid-template-columns: 1fr; }
+ .logo-img { height: 45px; max-width: 130px; }
+ .logo-texto { font-size: 1rem; }
+ .login-left { padding: 1rem; }
+ .login-box { padding: 1.2rem; }
+ .login-opciones { flex-wrap: wrap; }
+ .tandeo-dias { grid-template-columns: repeat(2, 1fr); }
+}
