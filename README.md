@@ -27,9 +27,9 @@ URL de consulta: https://nominatim.openstreetmap.org/search
 
 | Integrante | Participación |
 |---|---|
-| Kevin Ernesto Álvarez Ramírez | Desarrollo e integración de la página junto con Oswaldo. |
-| Oswaldo Alfredo Gómez Ríos | Desarrollo e integración de la página junto con Kevin. |
-| Bryan Rafael Hernández Delgado | Pruebas, documentación y preparación de la publicación en GitHub. |
+| Kevin Ernesto Álvarez Ramírez | Desarrollo e integración del código del proyecto  y documentación. |
+| Oswaldo Alfredo Gómez Ríos | Desarrollo e integración del código del proyecto y documentación. |
+| Bryan Rafael Hernández Delgado | Desarrollo e integración del código, pruebas de funcionamiento, validación HTML, documentación y publicación en GitHub Pages. |
 
 En la propuesta inicial, Ángel Alberto López Lares figuraba con el perfil de administrador. Los tres integrantes de la tabla estuvieron a cargo de esta etapa.
 
