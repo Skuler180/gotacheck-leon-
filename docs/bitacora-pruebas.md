@@ -31,4 +31,16 @@ La bitácora original del proyecto registró estos resultados en Node con almace
 La revisión original también registró una comprobación de sintaxis en los archivos JavaScript y una inspección de encabezados, etiquetas, imágenes, identificadores y enlaces locales en las ocho vistas.
 
 
-**Alcance.** La captura documenta el alta del reporte. Las pruebas de lógica se ejecutaron por separado. La consulta en línea de colonias y el recorrido completo en la web publicada siguen pendientes de verificación.
+## Pruebas desde el sitio publicado
+
+El proyecto se publicó correctamente en GitHub Pages. Se realizó una búsqueda de la colonia Centro mediante la API de Nominatim y se obtuvieron cinco coincidencias sin errores de conexión.
+
+## Validación HTML
+
+Se revisaron las ocho vistas mediante el validador W3C. Se encontraron cuatro errores relacionados con las ventanas emergentes de los paneles, los cuales se corrigieron agregando el atributo role="dialog".
+
+Las evidencias de responsividad y los resultados de las pruebas se incluyen en el documento final del proyecto.
+
+## Alcance
+
+Las pruebas se realizaron con cuentas y datos ficticios. El proyecto funciona como un prototipo escolar independiente de SAPAL. El recorrido completo de los reportes se comprobó en la versión local.
