@@ -4,9 +4,9 @@ Creamos GotaCheck León para la materia de Aplicaciones Web de la Universidad Te
 
 ## Cómo abrir el proyecto
 
-1. Descomprime el ZIP y abre la carpeta que contiene `index.html` en Visual Studio Code.
-2. Con la extensión Live Server instalada, haz clic derecho en `index.html` y selecciona **Open with Live Server**.
-3. En la página, entra a **Iniciar sesión**, elige un perfil y usa la cuenta de práctica correspondiente.
+Para ejecutar el proyecto, se debe descomprimir el archivo ZIP, abrir la carpeta del proyecto y hacer doble clic en el archivo index.html. La página se abrirá en el navegador sin necesidad de instalar programas adicionales. Para acceder al sistema, se debe seleccionar el perfil e ingresar las credenciales de práctica correspondientes.
+
+También se puede acceder al proyecto desde GitHub Pages sin necesidad de descargar los archivos.
 
 | Perfil | Correo de práctica | Contraseña de práctica |
 |---|---|---|
